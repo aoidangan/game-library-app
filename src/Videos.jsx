@@ -54,17 +54,17 @@ function Player({ src, poster, onError }) {
   return <video ref={ref} className="video-player" controls playsInline poster={poster} onError={onError} />
 }
 
-// 트레일러 목록. 누르면 앱 안에서 재생해요. 영상이 없는 게임은 이 구역을 그리지 않아요.
+// 트레일러 목록. 누르면 앱 안에서 재생해요.
 function Videos({ videos }) {
   const list = (videos ?? []).filter((v) => srcOf(v))
   const [current, setCurrent] = useState(null)
   const [failedIdx, setFailedIdx] = useState(null)
-  if (!list.length) return null
   const playing = current != null ? list[current] : null
   const failed = failedIdx === current
   return (
     <section className="detail-sec">
-      <h3>영상 {list.length}개</h3>
+      <h3>영상{list.length > 0 ? ` ${list.length}개` : ''}</h3>
+      {list.length === 0 && <p>없음</p>}
       {playing && !failed && (
         <Player key={current} src={srcOf(playing)} poster={thumbOf(playing)} onError={() => setFailedIdx(current)} />
       )}
