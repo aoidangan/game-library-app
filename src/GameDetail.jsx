@@ -152,15 +152,6 @@ function GameDetail({ game, shotsMap, favorite, hidden, onToggleFavorite, onTogg
           </section>
         )}
 
-        {game.description && (
-          <section className="detail-sec">
-            <div className="desc-block" lang="en">
-              <span className="desc-label">English</span>
-              <p className="original">{game.description}</p>
-            </div>
-          </section>
-        )}
-
         <section className="detail-sec info-list">
           {info.map(([label, value]) => (
             <p key={label}>
@@ -182,6 +173,15 @@ function GameDetail({ game, shotsMap, favorite, hidden, onToggleFavorite, onTogg
               RAWG (rawg.io)
             </a>
           </p>
+        )}
+
+        {game.description && (
+          <section className="detail-sec">
+            <div className="desc-block" lang="en">
+              <span className="desc-label">English</span>
+              <p className="original">{game.description}</p>
+            </div>
+          </section>
         )}
       </article>
       {lightbox != null && <Lightbox shots={shots} start={lightbox} onClose={() => setLightbox(null)} />}
