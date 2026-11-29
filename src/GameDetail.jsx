@@ -126,7 +126,7 @@ function GameDetail({ game, shotsMap, favorite, hidden, onToggleFavorite, onTogg
           </div>
         </section>
 
-        {(game.summary || game.description || descriptionKo) && (
+        {(game.summary || descriptionKo) && (
           <section className="detail-sec">
             <h3>소개</h3>
             {game.summary && <p className="summary-line">{game.summary}</p>}
@@ -134,12 +134,6 @@ function GameDetail({ game, shotsMap, favorite, hidden, onToggleFavorite, onTogg
               <div className="desc-block" lang="ko">
                 <span className="desc-label">한국어</span>
                 <p>{descriptionKo}</p>
-              </div>
-            )}
-            {game.description && (
-              <div className="desc-block" lang="en">
-                <span className="desc-label">English</span>
-                <p className="original">{game.description}</p>
               </div>
             )}
           </section>
@@ -155,6 +149,15 @@ function GameDetail({ game, shotsMap, favorite, hidden, onToggleFavorite, onTogg
                 <span key={f}>{f}</span>
               ))}
             </p>
+          </section>
+        )}
+
+        {game.description && (
+          <section className="detail-sec">
+            <div className="desc-block" lang="en">
+              <span className="desc-label">English</span>
+              <p className="original">{game.description}</p>
+            </div>
           </section>
         )}
 
