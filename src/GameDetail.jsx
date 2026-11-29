@@ -126,20 +126,14 @@ function GameDetail({ game, shotsMap, favorite, hidden, onToggleFavorite, onTogg
           </div>
         </section>
 
-        {(game.summary || descriptionKo) && (
+        {descriptionKo && (
           <section className="detail-sec">
-            <h3>소개</h3>
-            {game.summary && <p className="summary-line">{game.summary}</p>}
-            {descriptionKo && (
-              <div className="desc-block" lang="ko">
-                <span className="desc-label">한국어</span>
-                <p>{descriptionKo}</p>
-              </div>
-            )}
+            <h3>한국어 소개</h3>
+            <div className="desc-block" lang="ko">
+              <p>{descriptionKo}</p>
+            </div>
           </section>
         )}
-
-        <Videos videos={game.videos} />
 
         {features.length > 0 && (
           <section className="detail-sec">
@@ -159,6 +153,8 @@ function GameDetail({ game, shotsMap, favorite, hidden, onToggleFavorite, onTogg
             </p>
           ))}
         </section>
+
+        <Videos videos={(game.videos ?? []).slice(0, 10)} />
 
         {game.notionUrl && (
           <a className="notion-link" href={game.notionUrl} target="_blank" rel="noreferrer">
