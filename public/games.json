@@ -6809,7 +6809,104 @@
   "backgroundImage": "https://media.rawg.io/media/games/02a/02a7f96f5a1156642bc0f827fd1b63f0.jpg",
   "rawgId": 58698,
   "rawgSlug": "just-cause-4",
-  "descriptionKo": "용병 리코 로드리게스가 주인공인 액션 시리즈 네 번째 작품입니다. 갱단이 장악한 가상의 남미 국가 솔리스에서 폭발과 그랩플링을 활용해 거점을 무너뜨리는 오픈 월드 액션입니다."
+  "descriptionKo": "용병 리코 로드리게스가 주인공인 액션 시리즈 네 번째 작품입니다. 갱단이 장악한 가상의 남미 국가 솔리스에서 폭발과 그랩플링을 활용해 거점을 무너뜨리는 오픈 월드 액션입니다.",
+  "videos": [
+   {
+    "name": "PEGI EN - JC4 Complete Season",
+    "url": "https://steamcdn-a.akamaihd.net/steam/apps/256765169/movie480.mp4",
+    "poster": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256765169/movie.293x165.jpg?t=1573147937"
+   },
+   {
+    "name": "PEGI - Adversary Assault",
+    "url": "https://steamcdn-a.akamaihd.net/steam/apps/256759695/movie480.mp4",
+    "poster": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256759695/movie.293x165.jpg?t=1567094893"
+   },
+   {
+    "name": "PEGI EN - Danger Rising - embargo August 8 5pm BST",
+    "url": "https://steamcdn-a.akamaihd.net/steam/apps/256758499/movie480.mp4",
+    "poster": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256758499/movie.293x165.jpg?t=1567711192"
+   },
+   {
+    "name": "PEGI EN - Trials Toys and Terror",
+    "url": "https://steamcdn-a.akamaihd.net/steam/apps/256754300/movie480.mp4",
+    "poster": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256754300/movie.293x165.jpg?t=1561564656"
+   },
+   {
+    "name": "PEGI EN Los Demonios JC4",
+    "url": "https://steamcdn-a.akamaihd.net/steam/apps/256751361/movie480.mp4",
+    "poster": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256751361/movie.293x165.jpg?t=1558538106"
+   },
+   {
+    "name": "PEGI EN Spring Update JC4",
+    "url": "https://steamcdn-a.akamaihd.net/steam/apps/256751213/movie480.mp4",
+    "poster": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256751213/movie.293x165.jpg?t=1558454700"
+   },
+   {
+    "name": "PEGI EN - JC4 DLC Dare Devils trailer",
+    "url": "https://steamcdn-a.akamaihd.net/steam/apps/256748176/movie480.mp4",
+    "poster": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256748176/movie.293x165.jpg?t=1555430883"
+   },
+   {
+    "name": "PEGI EN Stunt Squad JC4",
+    "url": "https://steamcdn-a.akamaihd.net/steam/apps/256738837/movie480.mp4",
+    "poster": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256738837/movie.293x165.jpg?t=1545325337"
+   },
+   {
+    "name": "PEGI EN - Launch Trailer - Dec3 8am",
+    "url": "https://steamcdn-a.akamaihd.net/steam/apps/256737102/movie480.mp4",
+    "poster": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256737102/movie.293x165.jpg?t=1543857592"
+   },
+   {
+    "name": "PEGI EN - PC Highlights",
+    "url": "https://steamcdn-a.akamaihd.net/steam/apps/256736891/movie480.mp4",
+    "poster": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256736891/movie.293x165.jpg?t=1543511256"
+   },
+   {
+    "name": "PEGI EN One Man JC4",
+    "url": "https://steamcdn-a.akamaihd.net/steam/apps/256736729/movie480.mp4",
+    "poster": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256736729/movie.293x165.jpg?t=1543358095"
+   },
+   {
+    "name": "PEGI EN JC4 101 Trailer",
+    "url": "https://steamcdn-a.akamaihd.net/steam/apps/256735712/movie480.mp4",
+    "poster": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256735712/movie.293x165.jpg?t=1542389199"
+   },
+   {
+    "name": "PEGI EN JC4 Cinematic Trailer",
+    "url": "https://steamcdn-a.akamaihd.net/steam/apps/256735285/movie480.mp4",
+    "poster": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256735285/movie.293x165.jpg?t=1542024662"
+   },
+   {
+    "name": "PEGI EN JC4 Expansion Pass Teaser",
+    "url": "https://steamcdn-a.akamaihd.net/steam/apps/256733852/movie480.mp4",
+    "poster": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256733852/movie.293x165.jpg?t=1542024751"
+   },
+   {
+    "name": "PEGI EN - Panoramic",
+    "url": "https://steamcdn-a.akamaihd.net/steam/apps/256733422/movie480.mp4",
+    "poster": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256733422/movie.293x165.jpg?t=1542024803"
+   },
+   {
+    "name": "PEGI EN - Story Trailer",
+    "url": "https://steamcdn-a.akamaihd.net/steam/apps/256731771/movie480.mp4",
+    "poster": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256731771/movie.293x165.jpg?t=1542024843"
+   },
+   {
+    "name": "PEGI EN JC4 Rico's Rival",
+    "url": "https://steamcdn-a.akamaihd.net/steam/apps/256730214/movie480.mp4",
+    "poster": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256730214/movie.293x165.jpg?t=1542024890"
+   },
+   {
+    "name": "PEGI - English Gameplay Trailer",
+    "url": "https://steamcdn-a.akamaihd.net/steam/apps/256726585/movie480.mp4",
+    "poster": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256726585/movie.293x165.jpg?t=1542024936"
+   },
+   {
+    "name": "PEGI English Preorder Trailer",
+    "url": "https://steamcdn-a.akamaihd.net/steam/apps/256719549/movie480.mp4",
+    "poster": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256719549/movie.293x165.jpg?t=1542024983"
+   }
+  ]
  },
  {
   "id": "419461c8-b6e7-81be-afe2-d61b3d0eab3f",
@@ -6968,7 +7065,19 @@
   "backgroundImage": "https://media.rawg.io/media/screenshots/07f/07f9d94d2bed90ff8c580c739d44167f.jpg",
   "rawgId": 983313,
   "rawgSlug": "kamaeru-a-frog-refuge",
-  "descriptionKo": "개구리를 모으고 기르며 농사를 짓는 힐링 시뮬레이션입니다. 어린 시절의 습지를 개구리들의 안식처로 되살리기 위해 사진을 찍고 번식시키며 500종이 넘는 개구리를 수집하고, 서식지를 꾸미고 토종 작물을 심습니다."
+  "descriptionKo": "개구리를 모으고 기르며 농사를 짓는 힐링 시뮬레이션입니다. 어린 시절의 습지를 개구리들의 안식처로 되살리기 위해 사진을 찍고 번식시키며 500종이 넘는 개구리를 수집하고, 서식지를 꾸미고 토종 작물을 심습니다.",
+  "videos": [
+   {
+    "name": "Release Trailer",
+    "url": "https://steamcdn-a.akamaihd.net/steam/apps/257028619/movie480.mp4",
+    "poster": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257028619/movie.293x165.jpg?t=1717877628"
+   },
+   {
+    "name": "Announcement Trailer",
+    "url": "https://steamcdn-a.akamaihd.net/steam/apps/256952056/movie480.mp4",
+    "poster": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256952056/movie.293x165.jpg?t=1686414568"
+   }
+  ]
  },
  {
   "id": "419461c8-b6e7-815d-beee-df7a1a9cdf2d",
@@ -11437,7 +11546,14 @@
   "rawgMetacritic": null,
   "backgroundImage": "https://media.rawg.io/media/games/fc8/fc87bf54afe1dc079c724658ecfdc1c6.jpg",
   "rawgId": 43125,
-  "rawgSlug": "shadowrun-hong-kong"
+  "rawgSlug": "shadowrun-hong-kong",
+  "videos": [
+   {
+    "name": "Shadowrun: Hong Kong - Extended Edition",
+    "url": "https://steamcdn-a.akamaihd.net/steam/apps/256660480/movie480.mp4",
+    "poster": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256660480/movie.293x165.jpg?t=1454695302"
+   }
+  ]
  },
  {
   "id": "419461c8-b6e7-814f-9603-c0596b3dd866",
@@ -13391,7 +13507,29 @@
   "backgroundImage": "https://media.rawg.io/media/games/605/605e0c04ba48ece4b4ae7825473477f6.jpg",
   "rawgId": 529698,
   "rawgSlug": "the-calisto-protocol",
-  "descriptionKo": "글렌 스코필드가 이끄는 Striking Distance의 SF 서바이벌 호러로, <데드 스페이스>를 만든 팀의 노하우를 담았습니다. 목성의 위성 칼리스토에 있는 교도소에서 벌어지는 사건에서, 괴물과 마주치며 살아남아야 합니다."
+  "descriptionKo": "글렌 스코필드가 이끄는 Striking Distance의 SF 서바이벌 호러로, <데드 스페이스>를 만든 팀의 노하우를 담았습니다. 목성의 위성 칼리스토에 있는 교도소에서 벌어지는 사건에서, 괴물과 마주치며 살아남아야 합니다.",
+  "videos": [
+   {
+    "name": "The Callisto Protocol - Anniversary Trailer",
+    "url": "https://steamcdn-a.akamaihd.net/steam/apps/256990264/movie480.mp4",
+    "poster": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256990264/movie.293x165.jpg?t=1703127517"
+   },
+   {
+    "name": "The Callisto Protocol - Launch trailer",
+    "url": "https://steamcdn-a.akamaihd.net/steam/apps/256917573/movie480.mp4",
+    "poster": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256917573/movie.293x165.jpg?t=1669177504"
+   },
+   {
+    "name": "The Callisto Protocol - Trailer",
+    "url": "https://steamcdn-a.akamaihd.net/steam/apps/256909030/movie480.mp4",
+    "poster": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256909030/movie.293x165.jpg?t=1664826639"
+   },
+   {
+    "name": "The Callisto Protocol - Announce Trailer",
+    "url": "https://steamcdn-a.akamaihd.net/steam/apps/256890370/movie480.mp4",
+    "poster": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256890370/movie.293x165.jpg?t=1666658242"
+   }
+  ]
  },
  {
   "id": "419461c8-b6e7-813c-82ec-e0be5a2fb5f4",
@@ -14728,7 +14866,14 @@
   "backgroundImage": "https://media.rawg.io/media/screenshots/1bb/1bb647622627729a7f23a9d2a749a566.jpg",
   "rawgId": 1011495,
   "rawgSlug": "train-sim-world-6",
-  "descriptionKo": "기관차 운전의 기초를 익히는 무료 스타터 팩으로, 증기와 디젤, 전기 기관차의 조작을 훈련 센터에서 배웁니다. 자유 주행과 도색 도구를 써 본 뒤 표준·디럭스·스페셜 에디션으로 원하는 노선을 이어 갈 수 있습니다."
+  "descriptionKo": "기관차 운전의 기초를 익히는 무료 스타터 팩으로, 증기와 디젤, 전기 기관차의 조작을 훈련 센터에서 배웁니다. 자유 주행과 도색 도구를 써 본 뒤 표준·디럭스·스페셜 에디션으로 원하는 노선을 이어 갈 수 있습니다.",
+  "videos": [
+   {
+    "name": "Train Sim World® 6: Announce Trailer",
+    "url": "https://steamcdn-a.akamaihd.net/steam/apps/257189115/movie480.mp4",
+    "poster": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257189115/063f1da18493c4d769923c7dd8b8e47f37e6f8eb/movie_600x337.jpg?t=1758034882"
+   }
+  ]
  },
  {
   "id": "419461c8-b6e7-81c0-b39d-db4221172702",
