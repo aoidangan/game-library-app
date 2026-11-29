@@ -1,6 +1,8 @@
 import { useEffect, useState } from 'react'
 import { coverFallback, rawgImage } from './images.js'
 import { metaTier } from './metacritic.js'
+import Lightbox from './Lightbox.jsx'
+import Videos from './Videos.jsx'
 
 const BASE = import.meta.env.BASE_URL
 
@@ -29,13 +31,14 @@ function screenshotsOf(game, shotsMap) {
   }
   return (game.screenshots ?? []).map((url, i) => ({
     key: `rawg-${i}`,
+    full: url,
     style: { backgroundImage: `url('${rawgImage(url)}')`, backgroundSize: 'cover', backgroundPosition: 'center' },
   }))
 }
 
 // 게임 상세 화면. games.json(노션 + 진피클의 RAWG 보강 v2.1)에 있는 정보를 보여 줘요.
 function GameDetail({ game, shotsMap, favorite, hidden, onToggleFavorite, onToggleHidden, onClose }) {
-  const [showOriginal, setShowOriginal] = useState(false)
+  const [lightbox, setLightbox] = useState(null)
 
   // Esc 키로 닫기
   useEffect(() => {
@@ -45,6 +48,7 @@ function GameDetail({ game, shotsMap, favorite, hidden, onToggleFavorite, onTogg
   }, [onClose])
 
   const shots = screenshotsOf(game, shotsMap)
+  const descriptionKo = game.descriptionKo
   const features = game.features ? game.features.split(' · ').filter(Boolean) : []
   const metacritic = game.metacritic ?? game.rawgMetacritic
   const info = [
@@ -91,7 +95,14 @@ function GameDetail({ game, shotsMap, favorite, hidden, onToggleFavorite, onTogg
             <h3>스크린샷 {shots.length}장</h3>
             <div className="shots">
               {shots.map((s, i) => (
-                <div key={s.key} className="shot" style={s.style} role="img" aria-label={`스크린샷 ${i + 1}`} />
+                <button
+                  type="button"
+                  key={s.key}
+                  className="shot"
+                  style={s.style}
+                  aria-label={`스크린샷 ${i + 1} 크게 보기`}
+                  onClick={() => setLightbox(i)}
+                />
               ))}
             </div>
           </section>
@@ -115,20 +126,26 @@ function GameDetail({ game, shotsMap, favorite, hidden, onToggleFavorite, onTogg
           </div>
         </section>
 
-        {(game.summary || game.description) && (
+        {(game.summary || game.description || descriptionKo) && (
           <section className="detail-sec">
             <h3>소개</h3>
-            {game.summary && <p>{game.summary}</p>}
+            {game.summary && <p className="summary-line">{game.summary}</p>}
+            {descriptionKo && (
+              <div className="desc-block" lang="ko">
+                <span className="desc-label">한국어</span>
+                <p>{descriptionKo}</p>
+              </div>
+            )}
             {game.description && (
-              <>
-                <button type="button" className="link original-toggle" onClick={() => setShowOriginal((v) => !v)}>
-                  {showOriginal ? '원문 접기 ▲' : '영어 원문 보기 ▼'}
-                </button>
-                {showOriginal && <p className="original">{game.description}</p>}
-              </>
+              <div className="desc-block" lang="en">
+                <span className="desc-label">English</span>
+                <p className="original">{game.description}</p>
+              </div>
             )}
           </section>
         )}
+
+        <Videos videos={game.videos} />
 
         {features.length > 0 && (
           <section className="detail-sec">
@@ -164,6 +181,7 @@ function GameDetail({ game, shotsMap, favorite, hidden, onToggleFavorite, onTogg
           </p>
         )}
       </article>
+      {lightbox != null && <Lightbox shots={shots} start={lightbox} onClose={() => setLightbox(null)} />}
     </div>
   )
 }
