@@ -26,9 +26,16 @@ export default defineConfig(({ command, isPreview }) => ({
         ],
       },
       workbox: {
-        // 앱 화면과 games.json은 미리 저장해 두고, 표지는 볼 때마다 저장해서 오프라인에서도 열려요.
-        globPatterns: ['**/*.{js,css,html,png,json}'],
+        // 앱 화면(코드·아이콘)은 미리 저장해 두고, 표지는 볼 때마다 저장해서 오프라인에서도 열려요.
+        // games.json은 미리 저장하면 주간 동기화 후에도 옛 목록이 계속 보여서 제외해요.
+        globPatterns: ['**/*.{js,css,html,png}'],
         runtimeCaching: [
+          {
+            // 게임 목록은 항상 최신을 먼저 보여 주고(network-first), 오프라인이면 마지막으로 받은 걸 보여 줘요.
+            urlPattern: ({ url }) => url.pathname.endsWith('/games.json'),
+            handler: 'NetworkFirst',
+            options: { cacheName: 'games-data' },
+          },
           {
             urlPattern: ({ url }) => url.pathname.includes('/covers/'),
             handler: 'CacheFirst',
