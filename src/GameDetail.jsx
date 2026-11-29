@@ -1,5 +1,6 @@
 import { useEffect, useState } from 'react'
 import { coverFallback, rawgImage } from './images.js'
+import { metaTier } from './metacritic.js'
 
 const BASE = import.meta.env.BASE_URL
 
@@ -97,7 +98,7 @@ function GameDetail({ game, shotsMap, favorite, hidden, onToggleFavorite, onTogg
         )}
 
         <section className="detail-sec scores">
-          <div className="score">
+          <div className={`score meta-score${metacritic != null ? ` tier-${metaTier(metacritic)}` : ''}`}>
             <span className="label">메타크리틱</span>
             <strong>{metacritic ?? '–'}</strong>
           </div>
