@@ -1,4 +1,5 @@
 import { coverFallback } from './images.js'
+import { metaTier } from './metacritic.js'
 
 // 게임 하나를 보여 주는 카드. 목록과 "오늘 뭐 하지?"에서 같이 써요.
 // onOpen을 주면 카드를 눌러 상세 화면을 열 수 있어요.
@@ -22,7 +23,12 @@ function GameCard({ game, as: Tag = 'li', favorite = false, onOpen }) {
         </h2>
         <p className="meta">
           {game.genres.join(' · ')}
-          {game.metacritic != null && ` · 메타 ${game.metacritic}`}
+          {game.metacritic != null && (
+            <>
+              {' · '}
+              <span className={`meta-badge tier-${metaTier(game.metacritic)}`}>메타 {game.metacritic}</span>
+            </>
+          )}
         </p>
         <p className="tags">
           <span>{game.status}</span>
