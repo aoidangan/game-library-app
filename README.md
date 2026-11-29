@@ -22,6 +22,12 @@
 - 표지가 없는 Train Sim World ® 6은 RAWG 배경 이미지로 대신 보여요
 - RAWG에서도 못 찾은 4개(스크린샷·평점 없음): Steampunks Vs Skeletons, Evergreen Valley, NightReaper2, Typers Combat
 
+## v3 추가 기능 (2026-11-29)
+- 스크린샷을 누르면 전체 화면으로 커져요. 닫기·이전/다음 버튼, 좌우 스와이프, 키보드(←, →, Esc)를 지원해요.
+- 소개를 한국어 + English 로 같이 보여 줘요 (한국어 번역이 없으면 영어만).
+- 트레일러가 있는 게임은 상세 화면의 "영상"에서 앱 안에 재생해요 (Steam 상점 트레일러, HLS. 영상이 없으면 구역을 숨겨요).
+- `games.json`의 `descriptionKo`(한국어 소개)와 `videos[]`(트레일러)를 읽어요. 영상 파일은 누르기 전에는 받지 않아요.
+
 ## 실행
 ```
 npm install
