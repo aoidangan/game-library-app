@@ -14073,7 +14073,19 @@
   "backgroundImage": "https://media.rawg.io/media/games/704/704f831d2d132e9614931f1c4eab9e86.jpg",
   "rawgId": 274762,
   "rawgSlug": "the-outer-worlds",
-  "descriptionKo": "Obsidian과 Private Division이 만든 1인칭 SF 싱글플레이 RPG입니다. 거대 기업이 개척한 식민 행성을 배경으로, 선택과 대화로 갈라지는 이야기와 동료 중심의 모험을 그립니다."
+  "descriptionKo": "Obsidian과 Private Division이 만든 1인칭 SF 싱글플레이 RPG입니다. 거대 기업이 개척한 식민 행성을 배경으로, 선택과 대화로 갈라지는 이야기와 동료 중심의 모험을 그립니다.",
+  "videos": [
+   {
+    "name": "The Outer Worlds - Come to Halcyon Trailer KO",
+    "url": "https://steamcdn-a.akamaihd.net/steam/apps/256806014/movie480.mp4",
+    "poster": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256806014/movie.293x165.jpg?t=1603461827"
+   },
+   {
+    "name": "The Outer Worlds - E3 Trailer PEGI",
+    "url": "https://steamcdn-a.akamaihd.net/steam/apps/256806023/movie480.mp4",
+    "poster": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256806023/movie.293x165.jpg?t=1603464491"
+   }
+  ]
  },
  {
   "id": "419461c8-b6e7-81e6-84b8-f9af3a1644b2",
@@ -16270,15 +16282,16 @@
   "englishTitle": "Trash Goblin",
   "genres": [
    "시뮬레이션",
+   "캐주얼",
    "인디"
   ],
   "status": "시작 전",
   "rating": null,
   "koreanSupport": "공식 한글화",
-  "controllerSupport": false,
+  "controllerSupport": true,
   "metacritic": 71,
-  "features": "싱글플레이어 · 힐링 · 수집",
-  "summary": "잡동사니를 수집하고 정리하는 힐링 캐주얼 게임",
+  "features": "상점 운영 · 힐링 · 1인칭",
+  "summary": "잡동사니를 닦고 손봐 손님에게 파는 아늑한 상점 운영 시뮬레이션",
   "review": null,
   "addedDate": "2026-05-08",
   "epicId": "54f7949350c949c6a2c47f12e7b15636",
@@ -16296,7 +16309,7 @@
   "userRating": null,
   "rawgRatingsCount": 2,
   "playtime": null,
-  "released": null,
+  "released": "2025-05-28",
   "developers": [
    "Spilt Milk Studios"
   ],
@@ -16319,7 +16332,7 @@
   "backgroundImage": "https://media.rawg.io/media/screenshots/c25/c255b3df5981748448c91d5c7374c75b.jpg",
   "rawgId": 992194,
   "rawgSlug": "trash-goblin-2",
-  "descriptionKo": "버려진 장신구를 발굴하고 닦아 되살려 파는 힐링 상점 경영 게임입니다. 흙을 깎아 물건을 꺼내고 스펀지로 닦아 깨끗하게 만든 뒤, 업사이클로 조합해 새로운 물건으로 만들어 손님들의 엉뚱한 주문에 맞춥니다.",
+  "descriptionKo": "잡동사니를 발굴하고 닦아서 손님에게 파는 아늑한 상점 운영 시뮬레이션입니다. 흙과 때가 덮인 물건을 조각조각 벗겨 내고 스펀지로 닦아 새것처럼 되살린 뒤, 손님들의 기묘한 요청에 맞게 조합해 새 물건으로 만듭니다. 번 돈으로 도구와 가게를 업그레이드하며 공간을 꾸밀 수 있습니다.",
   "videos": [
    {
     "name": "1.1 Update - Spirit of Customer Service",
@@ -16345,6 +16358,36 @@
     "name": "Trash Goblin - Accessibility Features",
     "url": "https://steamcdn-a.akamaihd.net/steam/apps/257029236/movie480.mp4",
     "poster": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257029236/movie.293x165.jpg?t=1730970590"
+   },
+   {
+    "name": "1.6 Update - Spick & Span - KR",
+    "url": "https://video.akamai.steamstatic.com/store_trailers/2407830/1091675100/e97cb2329c71dea5d48116479976564c65e584a6/1788524854/hls_264_master.m3u8?t=1788525638",
+    "poster": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257417231/8bb38bea02b10069bf36783a08f388466c69cb6f/movie_600x337.jpg?t=1788525638"
+   },
+   {
+    "name": "Trailer Tuesday",
+    "url": "https://video.akamai.steamstatic.com/store_trailers/2407830/719364474/16bf77919025d11477cbdcb8f62f7f46534b1da7/1787058783/hls_264_master.m3u8?t=1787059853",
+    "poster": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257402257/121f2bae8c7bca9b5bcabf096ba519e6cc85fb60/movie_600x337.jpg?t=1787059853"
+   },
+   {
+    "name": "1.5 Update - Maker's Fortune",
+    "url": "https://video.akamai.steamstatic.com/store_trailers/2407830/885320506/d2bfb0d3a5adce356412e50b2e9ab5cf9e288812/1778163125/hls_264_master.m3u8?t=1778170990",
+    "poster": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257332938/8e948ec07f81199ec4b937fb6cd6a5af691db41f/movie_600x337.jpg?t=1778170990"
+   },
+   {
+    "name": "1.4 Update - New Horizons",
+    "url": "https://video.akamai.steamstatic.com/store_trailers/2407830/864327584/38a468131716a37b994f182e3c084a5f0d02fd2c/1772461909/hls_264_master.m3u8?t=1772616620",
+    "poster": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257296743/ead2eee0ec8b65f19c66b1e61b01c0430b1f4127/movie_600x337.jpg?t=1772616620"
+   },
+   {
+    "name": "Story Trailer",
+    "url": "https://video.akamai.steamstatic.com/store_trailers/2407830/1886262116/94dc18a9407e1e4caae0c8dbc660dd243b7079cb/1763649284/hls_264_master.m3u8?t=1763661911",
+    "poster": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257235244/95e95da0ffbeb1605cc0a620444671245ffb48c3/movie_600x337.jpg?t=1763661911"
+   },
+   {
+    "name": "1.3 Update - Success For Donoval",
+    "url": "https://video.akamai.steamstatic.com/store_trailers/2407830/856738090/5da6e536883444701d1bfd5927505759661a295a/1763580448/hls_264_master.m3u8?t=1763581004",
+    "poster": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257234630/1a598fdc77dc0e74e5f939b67068814aa1a30c09/movie_600x337.jpg?t=1763581004"
    }
   ]
  },
@@ -17084,7 +17127,7 @@
   "status": "시작 전",
   "rating": null,
   "koreanSupport": "공식 한글화",
-  "controllerSupport": false,
+  "controllerSupport": true,
   "metacritic": 74,
   "features": "싱글플레이어 · 관리 게임 · 캐주얼",
   "summary": "포도밭을 관리하고 와인을 생산하는 경영 시뮬",
@@ -17129,7 +17172,19 @@
   "backgroundImage": "https://media.rawg.io/media/screenshots/8b2/8b2f4cffdd3df178e1004ef75010a9c7_ubQVvHB.jpg",
   "rawgId": 349700,
   "rawgSlug": "hundred-days",
-  "descriptionKo": "새 포도밭을 물려받아 포도 품종과 재배 방식, 수확 시기를 정하고 양조 전 과정을 직접 결정하는 와이너리 경영 시뮬레이션입니다. 포도밭에서 판매까지 모든 선택이 술의 양과 품질에 영향을 주고, 좋은 술은 회사의 명성을 높여 더 빠르게 성장하게 합니다."
+  "descriptionKo": "새 포도밭을 물려받아 포도 품종과 재배 방식, 수확 시기를 정하고 양조 전 과정을 직접 결정하는 와이너리 경영 시뮬레이션입니다. 포도밭에서 판매까지 모든 선택이 술의 양과 품질에 영향을 주고, 좋은 술은 회사의 명성을 높여 더 빠르게 성장하게 합니다.",
+  "videos": [
+   {
+    "name": "Hundred Days - Winemaking Simulator Release Trailer",
+    "url": "https://steamcdn-a.akamaihd.net/steam/apps/256834515/movie480.mp4",
+    "poster": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256834515/movie.293x165.jpg?t=1620900675"
+   },
+   {
+    "name": "Hundred Days - Winemaking Simulator Trailer",
+    "url": "https://steamcdn-a.akamaihd.net/steam/apps/256784958/movie480.mp4",
+    "poster": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256784958/movie.293x165.jpg?t=1589200223"
+   }
+  ]
  },
  {
   "id": "419461c8-b6e7-817c-a11f-e5d036922776",
@@ -19705,7 +19760,7 @@
  },
  {
   "id": "419461c8-b6e7-8178-88aa-e55717aba183",
-  "title": "마인드캡",
+  "title": "마인드캅",
   "englishTitle": "Mindcop",
   "genres": [
    "어드벤처",
@@ -20949,96 +21004,6 @@
     "name": "Monument Valley 3 - Wishlist Now",
     "url": "https://steamcdn-a.akamaihd.net/steam/apps/257045498/movie480.mp4",
     "poster": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257045498/308f2f94a20265bcf97c2e238d6d0969bf163764/movie_600x337.jpg?t=1743087764"
-   }
-  ]
- },
- {
-  "id": "427461c8-b6e7-819b-8928-c2b904950db6",
-  "title": "Trash Goblin",
-  "englishTitle": null,
-  "genres": [
-   "시뮬레이션",
-   "캐주얼",
-   "인디"
-  ],
-  "status": "시작 전",
-  "rating": null,
-  "koreanSupport": "공식 한글화",
-  "controllerSupport": true,
-  "metacritic": null,
-  "features": "상점 운영 · 힐링 · 1인칭",
-  "summary": "잡동사니를 닦고 손봐 손님에게 파는 아늑한 상점 운영 시뮬레이션",
-  "review": null,
-  "addedDate": "2026-05-08",
-  "epicId": "",
-  "notionUrl": "https://app.notion.com/p/Trash-Goblin-427461c8b6e7819b8928c2b904950db6",
-  "screenshots": [
-   "https://media.rawg.io/media/screenshots/9f9/9f944b7a04216a4ef1299afc5fde9def.jpg",
-   "https://media.rawg.io/media/screenshots/811/8114357e1d49c6cb21367540f36205a6.jpg",
-   "https://media.rawg.io/media/screenshots/6a3/6a39360e165048bb2b650282b2d1c599.jpg",
-   "https://media.rawg.io/media/screenshots/6e5/6e5a4daca7de8702334e3dabcc8754d3.jpg",
-   "https://media.rawg.io/media/screenshots/ad1/ad1d296dbac1b423ccd9a55f09acdbb2.jpg",
-   "https://media.rawg.io/media/screenshots/9fa/9faf17521001fcd53114648a8ad10801.jpg"
-  ],
-  "description": "Trash Goblin is a wholesome & cosy shopkeeping game where you uncover and clean trinkets for sale! Customise them by upcycling and more to meet the eccentric requests of your endless colourful customers. Spend your savings to upgrade your shop, buy new and better tools, and customise your space! DISCOVER PECULIAR TRINKETSUnearth knick-knacks of all kinds by chipping away at the dirt and cruft they're embedded inside, wrestling with different types of dirt that yield in different ways. RESTORE FORGOTTEN CURIOS TO GLORYScrub all these strange items up nice and clean with your sponge to get them ready for sale!  UPCYLE INTO IMAGINATIVE NEW FORMS!Customise these curios by combining Trinkets together, turning them into strange and wonderful new items!  SELL TO A PARADE OF COLOURFUL CUSTOMERSA wide range of intriguing, odd and charming customers will frequent your store, some with interesting stories to tell, others after a particular object, some just browsing...  UPGRADE YOUR WORKSHOPSpend your savings to expand your tool set, and unlock more space to work in.\nTREAT YOURSELFCustomise your space, decorate your shelves however you like, get some nice plants, make it your own!MAXIMUM CHILL, ZERO PRESSUREThere's a gentle limit to how much you can do in a given day but customers will return, you can potter as much as you like, and there are no fail states.FEATURES:50+ Trinkets & Accessories with 100s of combinations & variations to find, clean, upcycle, sell and collect8 Tools to use across 3 Trinket-care minigames15+ NPC characters to get to know and sell to15+ Quests Endless customersEndless gameplay",
-  "rawgRating": null,
-  "userRating": null,
-  "rawgRatingsCount": null,
-  "playtime": 0,
-  "released": "2025-05-28",
-  "developers": [
-   "Spilt Milk Studios"
-  ],
-  "esrbRating": null,
-  "tags": [
-   "Singleplayer",
-   "Atmospheric",
-   "First-Person",
-   "Fantasy",
-   "Sandbox",
-   "Early Access",
-   "Point & Click",
-   "Family Friendly",
-   "3D",
-   "Colorful",
-   "Crafting",
-   "Relaxing"
-  ],
-  "rawgMetacritic": null,
-  "backgroundImage": "https://media.rawg.io/media/screenshots/c25/c255b3df5981748448c91d5c7374c75b.jpg",
-  "rawgId": 992194,
-  "rawgSlug": "trash-goblin-2",
-  "descriptionKo": "잡동사니를 발굴하고 닦아서 손님에게 파는 아늑한 상점 운영 시뮬레이션입니다. 흙과 때가 덮인 물건을 조각조각 벗겨 내고 스펀지로 닦아 새것처럼 되살린 뒤, 손님들의 기묘한 요청에 맞게 조합해 새 물건으로 만듭니다. 번 돈으로 도구와 가게를 업그레이드하며 공간을 꾸밀 수 있습니다.",
-  "videos": [
-   {
-    "name": "1.6 Update - Spick & Span - KR",
-    "url": "https://video.akamai.steamstatic.com/store_trailers/2407830/1091675100/e97cb2329c71dea5d48116479976564c65e584a6/1788524854/hls_264_master.m3u8?t=1788525638",
-    "poster": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257417231/8bb38bea02b10069bf36783a08f388466c69cb6f/movie_600x337.jpg?t=1788525638"
-   },
-   {
-    "name": "Trailer Tuesday",
-    "url": "https://video.akamai.steamstatic.com/store_trailers/2407830/719364474/16bf77919025d11477cbdcb8f62f7f46534b1da7/1787058783/hls_264_master.m3u8?t=1787059853",
-    "poster": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257402257/121f2bae8c7bca9b5bcabf096ba519e6cc85fb60/movie_600x337.jpg?t=1787059853"
-   },
-   {
-    "name": "1.5 Update - Maker's Fortune",
-    "url": "https://video.akamai.steamstatic.com/store_trailers/2407830/885320506/d2bfb0d3a5adce356412e50b2e9ab5cf9e288812/1778163125/hls_264_master.m3u8?t=1778170990",
-    "poster": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257332938/8e948ec07f81199ec4b937fb6cd6a5af691db41f/movie_600x337.jpg?t=1778170990"
-   },
-   {
-    "name": "1.4 Update - New Horizons",
-    "url": "https://video.akamai.steamstatic.com/store_trailers/2407830/864327584/38a468131716a37b994f182e3c084a5f0d02fd2c/1772461909/hls_264_master.m3u8?t=1772616620",
-    "poster": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257296743/ead2eee0ec8b65f19c66b1e61b01c0430b1f4127/movie_600x337.jpg?t=1772616620"
-   },
-   {
-    "name": "Story Trailer",
-    "url": "https://video.akamai.steamstatic.com/store_trailers/2407830/1886262116/94dc18a9407e1e4caae0c8dbc660dd243b7079cb/1763649284/hls_264_master.m3u8?t=1763661911",
-    "poster": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257235244/95e95da0ffbeb1605cc0a620444671245ffb48c3/movie_600x337.jpg?t=1763661911"
-   },
-   {
-    "name": "1.3 Update - Success For Donoval",
-    "url": "https://video.akamai.steamstatic.com/store_trailers/2407830/856738090/5da6e536883444701d1bfd5927505759661a295a/1763580448/hls_264_master.m3u8?t=1763581004",
-    "poster": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257234630/1a598fdc77dc0e74e5f939b67068814aa1a30c09/movie_600x337.jpg?t=1763581004"
    }
   ]
  },
